@@ -10,21 +10,18 @@ const GreenText = (props) => {
 }
 
 // Children here is only the text element
-ReactDOM.render(<RedText>Hello</RedText>,
-    document.getElementById('outer1'));
+ReactDOM.createRoot(document.getElementById('outer1'))
+.render(<RedText>Hello</RedText>);    
 
 // Here children represents a whole bunch of HTML.
-ReactDOM.render(
-    <GreenText>
+ReactDOM.createRoot(document.getElementById('outer2'))
+.render(<GreenText>
         Some more nested elements:
         <span><u>here</u></span> &amp; <span><b><i>here</i></b></span>
-    </GreenText>,
-    document.getElementById('outer2'));
+    </GreenText>);      
 
-ReactDOM.render(
-    <RedText>
+ReactDOM.createRoot(document.getElementById('outer3'))
+.render(<RedText>
         Some nested elements:
         <span><i>here</i></span> &amp; <span><b>here</b></span>
-    </RedText>,
-    document.getElementById('outer3'));
-
+    </RedText>); 

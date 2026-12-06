@@ -24,5 +24,5 @@ class Circle extends React.Component {
     }
 }
 
-
-ReactDOM.render(<Circle />, document.getElementById('react-state'))
+ReactDOM.createRoot(document.getElementById('react-state'))
+    .render(<Circle />);

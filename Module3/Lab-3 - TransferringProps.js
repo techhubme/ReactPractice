@@ -45,10 +45,9 @@ class Activities extends React.Component {
 }
 
 // Here we are rendering values to props
-ReactDOM.render(<Company companyName="Skillsoft"
+ReactDOM.createRoot(document.getElementById('react-props-transfer'))
+.render(<Company companyName="Skillsoft"
     employeeName="John"
     designation="Analyst"
     committees="Performance review, Data insights"
-    forums="StackOverflow, DataHelper" />,
-    document.getElementById('react-props-transfer'));
-
+    forums="StackOverflow, DataHelper" />);    

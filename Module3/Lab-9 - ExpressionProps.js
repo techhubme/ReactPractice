@@ -15,5 +15,5 @@ function List(props) {
     );
 }
 
-ReactDOM.render(<List/>,
-    document.getElementById('outer'));
+ReactDOM.createRoot(document.getElementById('outer'))
+.render(<List/>); 

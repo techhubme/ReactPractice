@@ -36,22 +36,16 @@ function RandomCircle(props) {
     return <AnyCircle />;
 }
 
-ReactDOM.render(<Circle color="pink" />,
-    document.getElementById('react-dynamic-prop1'));
+ReactDOM.createRoot(document.getElementById('react-dynamic-prop1')).render(<Circle color="pink" />);
 
-ReactDOM.render(<PurpleCircle />,
-    document.getElementById('react-dynamic-prop2'));
+ReactDOM.createRoot(document.getElementById('react-dynamic-prop2')).render(<PurpleCircle />);
 
-ReactDOM.render(<GreenCircle />,
-    document.getElementById('react-dynamic-prop3'));
+ReactDOM.createRoot(document.getElementById('react-dynamic-prop3')).render(<GreenCircle />);
 
-ReactDOM.render(<RedCircle />,
-    document.getElementById('react-dynamic-prop4'));
+ReactDOM.createRoot(document.getElementById('react-dynamic-prop4')).render(<RedCircle />);
 
-ReactDOM.render(<BlackCircle />,
-    document.getElementById('react-dynamic-prop5'));
+ReactDOM.createRoot(document.getElementById('react-dynamic-prop5')).render(<BlackCircle />);
 
 const randomIndex = Math.floor(Math.random() * 4);    
-ReactDOM.render(<RandomCircle index={randomIndex} />,
-    document.getElementById('react-dynamic-prop6'));
+ReactDOM.createRoot(document.getElementById('react-dynamic-prop6')).render(<RandomCircle index={randomIndex} />);
 

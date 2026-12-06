@@ -23,9 +23,9 @@ function NamesList(props) {
 }
 
 // TODO recording: Uncomment each and show in browser
+ReactDOM.createRoot(document.getElementById('outer'))
+    .render(<NamesList upto={3} />);
 
-// ReactDOM.render(<NamesList upto={3}/>,
-//     document.getElementById('outer'));
 
-ReactDOM.render(<NamesList upto={5}/>,
-    document.getElementById('outer'));
+// ReactDOM.createRoot(document.getElementById('outer'))
+// .render(<NamesList upto={5}/>); 

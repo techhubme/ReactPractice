@@ -43,10 +43,9 @@ class Activities extends React.Component{
     }
 }
 
-ReactDOM.render(<Company companyName = "Skillsoft"
+ReactDOM.createRoot(document.getElementById('react-props-spread'))
+.render(<Company companyName = "Skillsoft"
                          employeeName = "John"
                          designation = "Analyst"
                          committees = "Performance review, Data insights"
-                         forums = "StackOverflow, DataHelper"/>,
-                document.getElementById('react-props-spread'));
-
+                         forums = "StackOverflow, DataHelper"/>);

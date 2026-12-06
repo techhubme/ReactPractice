@@ -28,6 +28,4 @@ class Company extends React.Component {
     }
 }
 
-ReactDOM.render(<Company />, document.getElementById('react-nested-prop'));
-
-
+ReactDOM.createRoot(document.getElementById('react-nested-prop')).render(<Company />);

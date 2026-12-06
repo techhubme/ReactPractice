@@ -27,7 +27,4 @@ Student.defaultProps = {
     enrolled: true
 };
 
-ReactDOM.render(
-    <Student />,
-    document.getElementById("react-default-prop")
-); 
+ReactDOM.createRoot(document.getElementById('react-default-prop')).render(<Student />);

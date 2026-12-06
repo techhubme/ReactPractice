@@ -96,4 +96,5 @@ class DetailsBox extends React.Component {
     }
 }
 
-ReactDOM.render(<DetailsBox />, document.getElementById('react-update-state'));
+ReactDOM.createRoot(document.getElementById('react-update-state'))
+    .render(<DetailsBox />);

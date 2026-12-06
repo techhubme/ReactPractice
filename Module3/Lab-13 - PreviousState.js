@@ -22,9 +22,5 @@ class Counter extends React.Component {
     }
 }
 
-
-ReactDOM.render(<Counter increment={1} />,
-    document.getElementById('previous-state'));
-
-
-
+ReactDOM.createRoot(document.getElementById('previous-state'))
+    .render(<Counter increment={1} />);

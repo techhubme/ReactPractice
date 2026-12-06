@@ -52,49 +52,38 @@ Student.defaultProps = {
     enrolled: true
 };
 
-// TODO recording: Paste in each of these in turn, clear the console in developer tools
-// and refresh the page and show the result
+// TODO recording: Paste in each of these in turn, clear the console in developer tools, and refresh the page and show the result
 
-// ReactDOM.render( 
-//     <Student  />,  
-//     document.getElementById("react-default-prop") 
-// ); 
+// Failed prop type: The prop `major` is marked as required in `Student`, but its value is `undefined`.
+// ReactDOM.createRoot(document.getElementById('react-default-prop'))
+// .render(<Student  />);
 
-// ReactDOM.render( 
-//     <Student  major="Computer Science"/>,  
-//     document.getElementById("react-default-prop") 
-// ); 
+// No errors, default props will be used for id and enrolled
+// ReactDOM.createRoot(document.getElementById('react-default-prop'))
+// .render(<Student  major="Computer Science"/>);
 
-// ReactDOM.render( 
-//     <Student studentName={1234} major="Computer Science"/>,  
-//     document.getElementById("react-default-prop") 
-// ); 
+// Invalid prop type for studentName, should be string
+// ReactDOM.createRoot(document.getElementById('react-default-prop'))
+// .render(<Student studentName={1234} major="Computer Science"/>);
 
-// ReactDOM.render( 
-//     <Student studentName={"Peter"} 
+// Invalid prop type courses: Sorry, this course is not offered currently
+// ReactDOM.createRoot(document.getElementById('react-default-prop'))
+// .render( <Student studentName={"Peter"} 
 //              major="Computer Science"
-//              courses="Philosophy"/>,  
-//     document.getElementById("react-default-prop") 
-// ); 
+//              courses="Philosophy"/>);
 
-// ReactDOM.render( 
-//     <Student studentName={"Peter"} 
+// Invalid prop type for campus, should be one of 'North' or 'South'
+// ReactDOM.createRoot(document.getElementById('react-default-prop'))
+// .render( <Student studentName={"Peter"} 
 //              campus="East"
 //              major="Computer Science"
-//              courses="Math"/>,  
-//     document.getElementById("react-default-prop") 
-// ); 
+//              courses="Math"/>);
 
-
-ReactDOM.render( 
-    <Student studentName={"Ram Niwash"} 
+ReactDOM.createRoot(document.getElementById('react-default-prop'))
+.render(<Student studentName={"Ram Niwash"} 
              campus="North"
              major="Computer Science"
-             courses="Math"/>,  
-    document.getElementById("react-default-prop") 
-); 
-
-
+             courses="Math"/>);
 
 
 
