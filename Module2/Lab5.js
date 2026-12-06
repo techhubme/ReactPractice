@@ -1,16 +1,13 @@
-
 class Greeting extends React.Component {
-  render() {
+    render() {
+        var casual = Math.floor(Math.random() * 2) % 2 == 0;
 
-  	var casual = Math.floor(Math.random() * 2) % 2 == 0;
-
-	if (casual) {
-		return <Hi/>
-	} else {
-		return <Hello />
-	}
-
-  }
+        if (casual) {
+            return <Hi />
+        } else {
+            return <Hello />
+        }
+    }
 }
 
 function Hello() {
@@ -25,18 +22,18 @@ function Hello() {
 function Hi() {
     var now = new Date();
 
-    var days = ["Sunday", 
-    			"Monday",
-    			"Tuesday",
-    			"Wednesday",
-    			"Thursday",
-    			"Friday",
-    			"Saturday"];
+    var days = ["Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"];
     return (
         <div className="blue">
             Hi! Today is {days[now.getDay()]}
         </div>
-     );
+    );
 }
 
 
