@@ -48,3 +48,18 @@ We suggest that you begin by typing:
 
   cd myreactapp
   sudo npm start
+------------------------------------------------------------
+Advanced Features of React.
+
+List and Keys
+Point about assing keys to element of same level to remeber when using map for list.
+How to prevent render element from render function?
+- Return null instead of returning component.
+Where should state be stored?
+
+
+
+Q : How to pass all the props to next components?
+Ans : using ... spread operator
+Q Whay is specifiled componetns?
+What is context in React?
